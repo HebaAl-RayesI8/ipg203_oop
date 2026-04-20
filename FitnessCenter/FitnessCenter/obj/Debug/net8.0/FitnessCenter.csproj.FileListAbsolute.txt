@@ -1,0 +1,14 @@
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\bin\Debug\net8.0\FitnessCenter.exe
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\bin\Debug\net8.0\FitnessCenter.deps.json
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\bin\Debug\net8.0\FitnessCenter.runtimeconfig.json
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\bin\Debug\net8.0\FitnessCenter.dll
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\bin\Debug\net8.0\FitnessCenter.pdb
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.AssemblyInfoInputs.cache
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.AssemblyInfo.cs
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.csproj.CoreCompileInputs.cache
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.dll
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\refint\FitnessCenter.dll
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.pdb
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\FitnessCenter.genruntimeconfig.cache
+C:\Users\danie\Desktop\ipg203\FitnessCenter\FitnessCenter\obj\Debug\net8.0\ref\FitnessCenter.dll
